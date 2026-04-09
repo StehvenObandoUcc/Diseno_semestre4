@@ -1,0 +1,30 @@
+public class Video extends Publicacion {
+
+    private Idioma idioma;
+    private float duracionHoras;
+
+    public Idioma getIdioma() {
+        return idioma;
+    }
+    public void setIdioma(Idioma idioma) {
+        this.idioma = idioma;
+    }
+    public float getDuracionHoras() {
+        return duracionHoras;
+    }
+    public void setDuracionHoras(float duracionHoras) {
+        this.duracionHoras = Math.max(0, duracionHoras);
+    }
+    public Video() {
+    }
+    public Video(String titulo, double precio, Idioma idioma, float duracionHoras) {
+        super(titulo, precio);
+        setIdioma(idioma);
+        setDuracionHoras(duracionHoras);
+    }
+    @Override
+    public String toString() {
+        return "Video [" + super.toString() + ", idioma=" + idioma + ", duracionHoras=" + duracionHoras + "]";
+    }
+
+}
